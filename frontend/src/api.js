@@ -1,4 +1,4 @@
-const API = import.meta.env.VITE_API_URL || 'http://localhost:8080';
+const API = import.meta.env.VITE_API_URL ?? (window.location.port === '5173' ? 'http://localhost:8080' : '');
 export const get = async (path, auth) => {
   const res = await fetch(API + path, {headers: auth ? {Authorization:'Basic '+btoa(auth.username+':'+auth.password)} : {}});
   if (!res.ok) throw new Error(await res.text());

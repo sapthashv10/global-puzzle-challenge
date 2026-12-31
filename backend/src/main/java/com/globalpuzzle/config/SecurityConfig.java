@@ -39,7 +39,8 @@ public class SecurityConfig {
             .cors(Customizer.withDefaults())
             .authenticationProvider(provider)
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/h2-console/**", "/api/auth/**", "/api/puzzles/**",
+                .requestMatchers("/", "/index.html", "/assets/**", "/favicon.ico", "/error",
+                    "/h2-console/**", "/api/auth/**", "/api/puzzles/**",
                     "/api/leaderboard/**", "/api/daily-challenges/today").permitAll()
                 .requestMatchers("/api/admin/**").hasRole("ADMIN")
                 .requestMatchers(HttpMethod.POST, "/api/games/submit", "/api/daily-challenges/*/attempts").authenticated()

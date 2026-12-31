@@ -20,6 +20,13 @@ Advanced dark-themed Java full-stack PBL starter project.
 
 This is a runnable project foundation. Puzzle content is seeded with sample records. The Sudoku, word, number, memory and logic game views are interactive starter implementations; production-grade multiplayer, email verification, OAuth, rate limiting and tournament scheduling are future extensions.
 
+## Quickest run (Windows, no Maven or Node needed)
+Double-click **`RUN.bat`**. It starts the self-contained jar (React UI + REST API + H2 database) on port 8080:
+- App: `http://localhost:8080`
+- Admin login: `admin` / `Admin@123`
+
+`START-DEMO.bat` also starts the Vite dev server on `http://localhost:5173`.
+
 ## Requirements
 - JDK 21
 - Maven 3.9+
